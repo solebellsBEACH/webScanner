@@ -1,0 +1,4 @@
+node_modules/
+dist/
+anuncios.json
+*.js.map
